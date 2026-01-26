@@ -6,8 +6,8 @@
 </template>
 
 <script>
-import { projects } from '../data/projects'
-import ProjectCard from '../components/project/ProjectCard.vue'
+import { projects } from '@/data/projects'
+import ProjectCard from '@/components/project/ProjectCard.vue'
 
 
 export default {

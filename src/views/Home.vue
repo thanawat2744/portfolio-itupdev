@@ -1,6 +1,23 @@
 <template>
     <section>
-        <h1>Hi, I'm iTup</h1>
-        <p>Frontend Developer (Vue / React)</p>
+        <v-container>
+            <v-btn color="light">Hello Vuetify 3</v-btn>
+        </v-container>
+        <Intro />
     </section>
-</template>
+</template>''
+<script>
+import Intro from '@/components/home/Intro.vue'
+
+
+export default {
+    name: 'Projects',
+    components: {
+        Intro
+    },
+    data() {
+        return {
+        }
+    }
+}
+</script>
