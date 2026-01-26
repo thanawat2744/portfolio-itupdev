@@ -8,8 +8,14 @@
     </div>
 </template>
 
-<script setup>
-defineProps({
-    project: Object
-})
+<script>
+export default {
+    name: "ProjectCard",
+    props: {
+        project: {
+            type: Object,
+            required: true
+        }
+    }
+}
 </script>
