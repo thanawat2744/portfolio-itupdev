@@ -1,11 +1,13 @@
 <template>
     <section>
         <v-container>
-            <v-btn color="light">Hello Vuetify 3</v-btn>
+            <v-btn variant="outlined">
+                Button
+            </v-btn>
         </v-container>
         <Intro />
     </section>
-</template>''
+</template>
 <script>
 import Intro from '@/components/home/Intro.vue'
 

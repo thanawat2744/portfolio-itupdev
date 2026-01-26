@@ -1,14 +1,17 @@
 import { createApp } from 'vue'
 import App from '@/App.vue'
 import router from '@/router'
+
 import WebFont from 'webfontloader'
-import vuetify from './plugins/vuetify'
+
+import vuetify from '@/plugins/vuetify'
+
 import '@/assets/styles/main.scss'
 
-createApp(App)
-    .use(router)
-    .use(vuetify)
-    .mount('#app')
+const app = createApp(App)
+app.use(router)
+app.use(vuetify)
+app.mount('#app')
 
 WebFont.load({
     google: {

@@ -1,7 +1,7 @@
 <template>
     <section class="intro">
         <div class="container">
-            <h3 class="h-title">Portfolio</h3>
+            <h3 class="h-title box" ref="hTitle">Portfolio</h3>
             <h1 class="h-title text-large">
                 <div>Thanawat</div>
                 <div>Lorhana</div>
@@ -33,9 +33,11 @@ export default {
         }
     },
     mounted() {
-        gsap.to(this.$refs.box, {
+        gsap.to('.h-title', {
             x: 200,
-            duration: 1,
+            duration: 3,
+            backgroundColor: "#abffad",
+            repeat: true,
             ease: "power2.out"
         });
     }
