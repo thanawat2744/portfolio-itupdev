@@ -1,3 +1,17 @@
-body {
-    font-family: 'Kanit', sans-serif;
+:root {
+    --black: #000000;
+    --white: #ffffff;
+    --grey: #6E6E6E;
+    --dark: #212121;
+    --orange: #FF7E21;
 }
+body {
+    font-family: 'Prompt', sans-serif;
+    font-weight: normal;
+    font-size: 18px;
+}
+
+// .v-container {
+//     max-width: 1284px;
+//     margin: 0 auto;
+// }

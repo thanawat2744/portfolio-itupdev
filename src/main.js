@@ -7,6 +7,7 @@ import WebFont from 'webfontloader'
 import vuetify from '@/plugins/vuetify'
 
 import '@/assets/styles/main.scss'
+import '@/assets/styles/default.scss'
 
 const app = createApp(App)
 app.use(router)
@@ -15,6 +16,6 @@ app.mount('#app')
 
 WebFont.load({
     google: {
-        families: ['Kanit:wght@300;400;500;700;800&display=swap']
+        families: ['Prompt:wght@300;400;500;600&display=swap']
     }
 })

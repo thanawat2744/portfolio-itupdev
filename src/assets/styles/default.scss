@@ -1,0 +1,20 @@
+
+.dot {
+    --size: 10px;
+    display: inline-block;
+    width: var(--size);
+    height: var(--size);
+    border-radius: 100px;
+    background-color: var(--orange);
+    &-small {
+        --size: 4px;
+    }
+}
+
+.slash {
+    --thickness: 3px;
+    display: inline-block;
+    width: var(--thickness);
+    height: 34px;
+    background-color: var(--orange);
+}

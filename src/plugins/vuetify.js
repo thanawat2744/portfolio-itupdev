@@ -16,9 +16,12 @@ export default createVuetify({
             myTheme: {
                 dark: false,
                 colors: {
-                    primary: '#1976D2',
-                    secondary: '#424242',
-                    accent: '#82B1FF',
+                    black: '#000000',
+                    dark: '#212121',
+                    white: '#FFFFFF',
+                    grey: '#6E6E6E',
+                    orange: '#FF7E21',
+                    transparent: '#FFFFFF00',
                 },
             },
         },

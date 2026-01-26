@@ -2,7 +2,7 @@
   <v-app>
     <Header />
     <router-view />
-    <Footer />
+    <!-- <Footer /> -->
   </v-app>
 </template>
 

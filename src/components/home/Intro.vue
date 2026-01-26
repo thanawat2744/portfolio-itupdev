@@ -1,20 +1,23 @@
 <template>
     <section class="intro">
-        <div class="container">
-            <h3 class="h-title box" ref="hTitle">Portfolio</h3>
-            <h1 class="h-title text-large">
-                <div>Thanawat</div>
-                <div>Lorhana</div>
-            </h1>
-            <div class="text-bg">
-                <div id="bg-txt1">Thanawat Thanawat</div>
-                <div id="bg-txt2">Lorhana Lorhana</div>
-                <div id="bg-txt3">FRONTEND FRONTEND</div>
-                <div id="bg-txt4">HTMLEDITOR HTMLEDITOR</div>
-            </div>
-            <h2 class="h-title txt1">FRONT END</h2>
-            <h2 class="h-title txt2">HTML EDITOR</h2>
-        </div>
+        <v-container>
+            <v-row>
+                <v-col cols="11" offset="1">
+                    <div class="box-text h-title">portfolio</div>
+                    <div class="box-text">
+                        <div class="txt">THANAWAT</div>
+                        <div class="txt">LORHANA</div>
+                    </div>
+                    <div class="box-text">
+                        <div class="txt txt-sub">FRONT-END</div>
+                        <div class="d-flex align-center px-7">
+                            <v-divider class="opacity-100 rounded" :thickness="3" color="orange" vertical style="height: 34px;"></v-divider>
+                        </div>
+                        <div class="txt txt-sub">HTML EDITOR</div>
+                    </div>
+                </v-col>
+            </v-row>
+        </v-container>
     </section>
 </template>
 
@@ -27,27 +30,28 @@ gsap.registerPlugin(ScrollTrigger);
 export default {
     name: "Intro",
     props: {
-        title: {
-            type: String,
-            default: "Welcome to My Portfolio"
-        }
     },
     mounted() {
-        gsap.to('.h-title', {
-            x: 200,
-            duration: 3,
-            backgroundColor: "#abffad",
-            repeat: true,
-            ease: "power2.out"
-        });
+        // gsap.to('.h-title', {
+        //     x: 200,
+        //     duration: 3,
+        //     backgroundColor: "#abffad",
+        //     repeat: true,
+        //     ease: "power2.out"
+        // });
     }
 }
 </script>
 
 <style lang="scss" scope>
-.box {
-    width: 100px;
-    height: 100px;
-    background: #4CAF50;
+.box-text {
+    font-size: 64px;
+    line-height: 1.1em;
+    display: flex;
+    align-items: center;
+    text-transform: uppercase;
+    & + .box-text {
+        margin-top: 39px;
+    }
 }
 </style>
