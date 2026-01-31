@@ -28,7 +28,7 @@ export default {
 
 <style lang="scss" scoped>
 .section-intro {
-    height: 100vh;
+    height: calc(100vh - 60px);
     display: flex;
     align-items: center;
 }

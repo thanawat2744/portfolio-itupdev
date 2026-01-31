@@ -7,7 +7,7 @@ import WebFont from 'webfontloader'
 import vuetify from '@/plugins/vuetify'
 
 import '@/assets/styles/main.scss'
-import '@/assets/styles/default.scss'
+import '@/assets/styles/_default.scss'
 
 const app = createApp(App)
 app.use(router)
