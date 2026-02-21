@@ -5,7 +5,7 @@
                 <v-col cols="11" offset="1">
                     <div class="box-text h-title">portfolio</div>
                     <div class="box-text">
-                        <div class="txt">THANAWAT</div>
+                        <div class="txt">testdev</div>
                         <div class="txt">LORHANA</div>
                     </div>
                     <div class="box-text">
